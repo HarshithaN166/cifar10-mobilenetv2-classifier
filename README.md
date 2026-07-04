@@ -1,174 +1,68 @@
-# CIFAR-10 MobileNetV2 Image Classifier
+# CIFAR-10 Image Classification with MobileNetV2
 
-A deep learning image classification project that leverages **MobileNetV2** and **TensorFlow/Keras** to classify images from the **CIFAR-10** dataset. This project demonstrates transfer learning, model training, inference, performance evaluation, and visualization of training metrics.
+This project demonstrates training a MobileNetV2 model for image classification on the CIFAR-10 dataset. It includes a Jupyter Notebook for training and a Python script for inference.
 
----
-
-## 📌 Project Overview
-
-This project implements an end-to-end image classification pipeline using the MobileNetV2 architecture. The model is trained on the CIFAR-10 dataset, which consists of 60,000 color images belonging to 10 different classes.
-
-The project includes:
-
-- Data preprocessing
-- Model training using MobileNetV2
-- Model evaluation
-- Image inference
-- Training history visualization
-- Documentation
-
----
-
-## 🚀 Features
-
-- Image classification using MobileNetV2
-- TensorFlow/Keras implementation
-- CIFAR-10 dataset support
-- Training and validation accuracy visualization
-- Model performance evaluation
-- Easy inference on new images
-- Well-documented project structure
-
----
-
-## 🛠️ Technologies Used
-
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- Jupyter Notebook
-
----
-
-## 📂 Project Structure
+## Folder Structure
 
 ```
 .
-├── train.ipynb                 # Model training notebook
-├── inference.py                # Run predictions using trained model
-├── cifar10_mobilenetv2.keras   # Trained model
-├── requirements.txt            # Project dependencies
-├── documentation.md            # Project documentation
-├── README.md                   # Repository documentation
-├── training_history.png        # Training visualization
-└── ...
+├── cifar10_mobilenetv2.keras
+├── inference.py
+├── OIP.jpg
+├── requirements.txt
+├── train.ipynb
+├── training_curves.png
+└── venv/
 ```
 
----
+- `cifar10_mobilenetv2.keras`: The trained Keras model.
+- `inference.py`: Script to run inference on a single image.
+- `OIP.jpg`: An example image for inference.
+- `requirements.txt`: Python dependencies.
+- `train.ipynb`: Jupyter Notebook for training the model.
+- `training_curves.png`: Plot of training and validation accuracy and loss.
 
-## 📊 Dataset
+## Environment Setup
 
-The project uses the **CIFAR-10** dataset, which contains:
+1.  **Create a virtual environment:**
 
-- 60,000 RGB images
-- 10 image classes
-- 50,000 training images
-- 10,000 testing images
+    ```bash
+    python -m venv venv
+    ```
 
-### Classes
+2.  **Activate the virtual environment:**
 
-- Airplane
-- Automobile
-- Bird
-- Cat
-- Deer
-- Dog
-- Frog
-- Horse
-- Ship
-- Truck
+    -   **Windows:**
+        ```bash
+        .\venv\Scripts\activate
+        ```
+    -   **macOS/Linux:**
+        ```bash
+        source venv/bin/activate
+        ```
 
----
+3.  **Install the required dependencies:**
 
-## ⚙️ Installation
+    ```bash
+    pip install -r requirements.txt
+    ```
 
-Clone the repository:
+## Running the code
+
+### Training
+
+1.  **Start Jupyter Notebook:**
+
+    ```bash
+    jupyter notebook
+    ```
+
+2.  Open and run the `train.ipynb` notebook.
+
+### Inference
+
+To run inference on an image, use the `inference.py` script:
 
 ```bash
-git clone https://github.com/<your-username>/cifar10-mobilenetv2-classifier.git
+python inference.py --image_path OIP.jpg
 ```
-
-Navigate into the project directory:
-
-```bash
-cd cifar10-mobilenetv2-classifier
-```
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ Training
-
-Open the notebook:
-
-```bash
-jupyter notebook train.ipynb
-```
-
-Run all cells to train the MobileNetV2 model.
-
----
-
-## 🔍 Inference
-
-To perform predictions using the trained model:
-
-```bash
-python inference.py
-```
-
----
-
-## 📈 Results
-
-The project evaluates the model using standard classification metrics and visualizes:
-
-- Training Accuracy
-- Validation Accuracy
-- Training Loss
-- Validation Loss
-
-Training history graphs are included for performance analysis.
-
----
-
-## 🎯 Future Improvements
-
-- Improve classification accuracy through hyperparameter tuning
-- Add data augmentation techniques
-- Deploy the model using Flask or FastAPI
-- Build a web interface for image uploads
-- Convert the model for mobile deployment using TensorFlow Lite
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork the repository
-2. Create a new branch
-3. Commit your changes
-4. Push the branch
-5. Open a Pull Request
-
----
-
-## 📜 License
-
-This project is intended for educational and learning purposes.
-
----
-
-## 👨‍💻 Author
-
-**Harshitha Harshitha**
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
